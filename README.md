@@ -5,7 +5,6 @@
 [![Built With](https://img.shields.io/badge/Built%20With-HTML%20%7C%20CSS%20%7C%20JS-orange?style=for-the-badge)](#)
 
 > **Data Scientist · MSc Data Science & Analytics · NUI Maynooth, Ireland**  
-> Available for full-time roles · Stamp 1G · Maynooth, Co. Kildare
 
 ---
 
@@ -17,14 +16,12 @@
 
 ## 📌 About
 
-This is my personal portfolio website - a single-page application showcasing my skills, projects, experience, and research as a Data Scientist. Built entirely with vanilla HTML, CSS, and JavaScript. No frameworks, no dependencies, fast loading.
+My personal portfolio - a single-page site showcasing my transition from full-stack development into data analytics: dashboards, forecasting projects, and the toolkit behind them. Built entirely with vanilla HTML, CSS, and JavaScript. No frameworks, no dependencies, fast loading.
 
 ---
 
 ## ✨ Features
 
-- **Light / Dark theme** toggle with localStorage persistence
-- **Animated background** - aurora blobs, wave flow lines, 3D floating wireframe objects
 - **Highlight cursor effect** - soft glow follows mouse
 - **Contact form** powered by EmailJS - messages go directly to my inbox
 - **Fully responsive** - mobile, tablet, and desktop
@@ -48,11 +45,12 @@ This is my personal portfolio website - a single-page application showcasing my 
 ## 📂 Project Structure
 
 ```
-vishwa-portfolio/
-├── index.html          # Main portfolio 
-├── Hero Image.jpeg     # Profile photo 
-├── README.md           # This file
-└── LICENSE             # MIT License
+Portfolio/
+├── index.html       # Main portfolio (markup, styles, scripts)
+├── profile.png      # Profile photo
+├── resume.pdf       # Downloadable CV
+├── README.md        # This file
+└── LICENSE          # MIT License
 ```
 
 ---
@@ -62,7 +60,7 @@ vishwa-portfolio/
 No build step needed. Just clone and open:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/portfolio.git
+git clone https://github.com/vishwar-2003/Portfolio.git
 cd portfolio
 # Open index.html in your browser
 ```
@@ -89,4 +87,4 @@ Feel free to use it as inspiration - but please don't copy it directly as your o
 
 ---
 
-<p align="center">Built with 💜 by Vishwa R · 2026</p>
+<p align="center">Built by Vishwa Ravikumar · 2026</p>
